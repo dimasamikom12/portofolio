@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dimas, S.Kom. | Portofolio</title>
+  <meta name="description" content="Portofolio Dimas, S.Kom., lulusan S1 Sistem Informasi Universitas Amikom Yogyakarta.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 dan Bootstrap Icons (butuh internet saat web dibuka) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR (komponen navbar Bootstrap) -->
+  <nav class="navbar navbar-expand-md sticky-top site-header">
+    <div class="container">
+      <a class="navbar-brand" href="#atas">Portofolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+              aria-controls="nav" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav gap-md-1">
+          <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Saya</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skill">Skill</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyek">Proyek</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pendidikan">Pendidikan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="atas">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start hero-text">
+            <span class="status-badge mb-3"><span class="dot"></span>Terbuka untuk lowongan</span>
+            <h1 class="mx-auto mx-lg-0">Dimas, S.Kom.</h1>
+            <p class="hero-role">Lulusan <strong>S1 Sistem Informasi</strong></p>
+            <ul class="hero-info">
+              <li><i class="bi bi-building" aria-hidden="true"></i>Universitas Amikom Yogyakarta</li>
+              <li><i class="bi bi-award" aria-hidden="true"></i>IPK 3,53</li>
+              <li><i class="bi bi-calendar-check" aria-hidden="true"></i>Lulus 2026</li>
+            </ul>
+            <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3 mt-4">
+              <a class="btn btn-primary btn-lg rounded-pill px-4" href="#proyek">Lihat proyek</a>
+              <a class="btn btn-outline-primary btn-lg rounded-pill px-4" href="#kontak">Hubungi saya</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2">
+            <!-- Fotomu: foto_dimas.jpg (satu folder dengan index.html). Kalau belum ada, huruf "D" tampil sementara. -->
+            <div class="hero-photo photo-wrap mx-auto">
+              <figure class="about-photo mb-0">
+                <img src="foto_dimas.jpg" alt="Foto Dimas" onerror="this.remove()">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <h2>Tentang Saya</h2>
+
+        <div class="row g-5 align-items-center text-start">
+          <div class="col-lg-7 about-text">
+            <p>
+              Saya lulusan S1 Sistem Informasi Universitas Amikom Yogyakarta yang memiliki pemahaman
+              dalam pencatatan dan pengelolaan data transaksi melalui proyek akademik berupa aplikasi
+              Point of Sale (POS), website pengelolaan laundry, dan website e-commerce.
+            </p>
+            <p>
+              Saya memiliki sikap teliti, rapi, dan bertanggung jawab, serta mampu mempelajari sistem
+              baru dengan cepat. Saat ini saya sedang mendalami Microsoft Excel untuk pengolahan dan
+              pelaporan data.
+            </p>
+            <!-- Taruh file CV-mu di folder ini dengan nama CV-Dimas.pdf -->
+            <a class="btn btn-primary btn-lg rounded-pill px-4 mt-4" href="CV-Dimas.pdf" download="CV-Dimas.pdf">
+              <i class="bi bi-download me-2"></i>Unduh CV
+            </a>
+          </div>
+          <div class="col-lg-5">
+            <div class="d-grid gap-3">
+              <div class="card card-lift border-0 shadow-sm rounded-4">
+                <div class="card-body d-flex align-items-center gap-3 p-4">
+                  <div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-mortarboard"></i></div>
+                  <div>
+                    <h6 class="card-subtitle text-body-secondary mb-1">Jurusan</h6>
+                    <p class="card-text fw-semibold mb-0">S1 Sistem Informasi</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card card-lift border-0 shadow-sm rounded-4">
+                <div class="card-body d-flex align-items-center gap-3 p-4">
+                  <div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-building"></i></div>
+                  <div>
+                    <h6 class="card-subtitle text-body-secondary mb-1">Kampus</h6>
+                    <p class="card-text fw-semibold mb-0">Universitas Amikom Yogyakarta</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card card-lift border-0 shadow-sm rounded-4">
+                <div class="card-body d-flex align-items-center gap-3 p-4">
+                  <div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-award"></i></div>
+                  <div>
+                    <h6 class="card-subtitle text-body-secondary mb-1">IPK</h6>
+                    <p class="card-text fw-semibold mb-0">3,53</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILL -->
+    <section id="skill" class="section section-tint">
+      <div class="container">
+        <h2>Skill</h2>
+        <div class="row g-4 text-start">
+
+          <!-- TEKNIS -->
+          <div class="col-lg-4">
+            <div class="card card-lift border-0 shadow-sm rounded-4 h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box mb-0"><i class="bi bi-laptop"></i></div>
+                  <h3 class="card-title h5 mb-0">Teknis</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-chip">Pengoperasian komputer</span>
+                  <span class="skill-chip">Microsoft Word</span>
+                  <span class="skill-chip">Microsoft Excel <small>(terus dikembangkan)</small></span>
+                  <span class="skill-chip">Pencatatan dan input data</span>
+                  <span class="skill-chip">Dasar basis data</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- NON-TEKNIS -->
+          <div class="col-lg-4">
+            <div class="card card-lift border-0 shadow-sm rounded-4 h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box mb-0"><i class="bi bi-people"></i></div>
+                  <h3 class="card-title h5 mb-0">Non-Teknis</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-chip alt">Teliti</span>
+                  <span class="skill-chip alt">Bertanggung jawab</span>
+                  <span class="skill-chip alt">Kerja sama tim</span>
+                  <span class="skill-chip alt">Adaptasi</span>
+                  <span class="skill-chip alt">Manajemen waktu</span>
+                  <span class="skill-chip alt">Kemauan belajar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BAHASA -->
+          <div class="col-lg-4">
+            <div class="card card-lift border-0 shadow-sm rounded-4 h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box mb-0"><i class="bi bi-translate"></i></div>
+                  <h3 class="card-title h5 mb-0">Bahasa</h3>
+                </div>
+                <ul class="list-unstyled mb-0">
+                  <li class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <span class="fw-medium">Bahasa Indonesia</span>
+                    <span class="badge rounded-pill level level-main">Aktif</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-center pt-3">
+                    <span class="fw-medium">Bahasa Inggris</span>
+                    <span class="badge rounded-pill level">Dasar</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <h2>Proyek</h2>
+        <div class="row g-4 justify-content-center text-start">
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-lift project-card border-0 shadow-sm rounded-4 h-100"
+                 data-title="Website manajemen laundry"
+                 data-desc="Website untuk mencatat pesanan dan mengelola data transaksi usaha laundry.">
+              <!-- Daftar video proyek ini. Tambah video: salin satu baris <li>, lalu ganti ID dan judulnya.
+                   ID = 11 karakter setelah "v=" di alamat video YouTube. Baris yang ID-nya belum diganti otomatis tidak ditampilkan. -->
+              <ul class="project-videos d-none">
+                <li data-id="VtcXKR5x64k" data-judul="Alur Penelitian Sistem Informasi Laundry Berbasis Web"></li>
+                <li data-id="PVYim2PoWIM" data-judul="Demo Progres Web Manajemen Laundry"></li>
+                <li data-id="cnai99R_9s8" data-judul="Progres Naskah Laporan Mingguan - Mingguan 2"></li>
+                <li data-id="9bDDBzieQXU" data-judul="Demo Progres Web Manajemen Laundry - Mingguan 3"></li>
+                <li data-id="rOJFDLDyaTs" data-judul="Progres Naskah Laporan Mingguan 3"></li>
+              </ul>
+              <div class="shot shot-video">
+                <span class="play-badge" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="card-title h5">
+                  <button type="button" class="project-open stretched-link" data-bs-toggle="modal" data-bs-target="#modal-video">Website manajemen laundry</button>
+                </h3>
+                <p class="card-text text-body-secondary">Website untuk mencatat pesanan dan mengelola data transaksi usaha laundry.</p>
+                <span class="project-hint mt-auto"><i class="bi bi-play-circle me-2"></i>Tonton video</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-lift project-card border-0 shadow-sm rounded-4 h-100"
+                 data-title="Marketplace dan sistem kasir (POS)"
+                 data-desc="Website marketplace dengan katalog produk, keranjang belanja, pembayaran, dan sistem kasir (POS) untuk mencatat laporan pembelian.">
+              <!-- Daftar video proyek ini. Tambah video: salin satu baris <li>, lalu ganti ID dan judulnya.
+                   ID = 11 karakter setelah "v=" di alamat video YouTube. Baris yang ID-nya belum diganti otomatis tidak ditampilkan. -->
+              <ul class="project-videos d-none">
+                <li data-id="6UAadV0Mvqw" data-judul="WEB MARKETPLACE"></li>
+              </ul>
+              <div class="shot shot-video">
+                <span class="play-badge" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="card-title h5">
+                  <button type="button" class="project-open stretched-link" data-bs-toggle="modal" data-bs-target="#modal-video">Marketplace dan sistem kasir (POS)</button>
+                </h3>
+                <p class="card-text text-body-secondary">Website marketplace dengan katalog produk, keranjang belanja, pembayaran, dan sistem kasir (POS) untuk mencatat laporan pembelian.</p>
+                <span class="project-hint mt-auto"><i class="bi bi-play-circle me-2"></i>Tonton video</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-lift project-card border-0 shadow-sm rounded-4 h-100"
+                 data-title="Website manajemen bakery"
+                 data-desc="Website untuk mengelola data usaha bakery.">
+              <!-- Daftar video proyek ini. Tambah video: salin satu baris <li>, lalu ganti ID dan judulnya.
+                   ID = 11 karakter setelah "v=" di alamat video YouTube. Baris yang ID-nya belum diganti otomatis tidak ditampilkan. -->
+              <ul class="project-videos d-none">
+                <li data-id="m7rvedUFZaI" data-judul="SISTEM INFORMASI MANAJEMEN TOKO ROTI"></li>
+              </ul>
+              <div class="shot shot-video">
+                <span class="play-badge" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="card-title h5">
+                  <button type="button" class="project-open stretched-link" data-bs-toggle="modal" data-bs-target="#modal-video">Website manajemen bakery</button>
+                </h3>
+                <p class="card-text text-body-secondary">Website untuk mengelola data usaha bakery.</p>
+                <span class="project-hint mt-auto"><i class="bi bi-play-circle me-2"></i>Tonton video</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-note">
+          <span class="icon-box"><i class="bi bi-folder2-open" aria-hidden="true"></i></span>
+          <div>
+            <h3 class="project-note-title">Proyek lainnya akan menyusul</h3>
+            <p>Saya juga pernah mengerjakan beberapa proyek website lainnya. Karena berkasnya masih dalam proses saya cari, proyek-proyek tersebut belum dapat ditampilkan di sini dan akan saya tambahkan setelah ditemukan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="pendidikan" class="section section-tint">
+      <div class="container">
+        <h2>Pendidikan</h2>
+        <div class="row g-4 justify-content-center text-start">
+
+          <div class="col-md-6">
+            <div class="card card-lift edu-card border-0 shadow-sm rounded-4 h-100">
+              <div class="card-body p-4">
+                <div class="edu-head">
+                  <!-- Logo: img/amikom.png (kalau belum ada, tampil ikon) -->
+                  <div class="edu-logo-tile">
+                    <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                    <img src="img/amikom.png" alt="Logo Universitas Amikom Yogyakarta" loading="lazy" onerror="this.remove()">
+                  </div>
+                  <span class="edu-period">2022 - 2026</span>
+                </div>
+                <h3 class="edu-title">Universitas Amikom Yogyakarta</h3>
+                <p class="edu-sub">S1 Sistem Informasi &middot; IPK 3,53</p>
+                <ul class="edu-list">
+                  <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Mempelajari pengembangan sistem informasi, basis data, analisis sistem, dan teknologi web.</span></li>
+                  <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Mengembangkan beberapa proyek akademik berbasis website.</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card card-lift edu-card border-0 shadow-sm rounded-4 h-100">
+              <div class="card-body p-4">
+                <div class="edu-head">
+                  <!-- Logo: img/logo-sma.png (kalau belum ada, tampil ikon) -->
+                  <div class="edu-logo-tile">
+                    <i class="bi bi-book" aria-hidden="true"></i>
+                    <img src="img/logo-sma.png" alt="Logo SMA Negeri 7 Enrekang" loading="lazy" onerror="this.remove()">
+                  </div>
+                  <span class="edu-period">2019 - 2021</span>
+                </div>
+                <h3 class="edu-title">SMA Negeri 7 Enrekang</h3>
+                <p class="edu-sub">Jurusan IPA</p>
+                <ul class="edu-list">
+                  <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Memiliki dasar pembelajaran di bidang sains dan teknologi.</span></li>
+                  <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Aktif mengikuti kegiatan sekolah dan organisasi OSIS.</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- KONTAK -->
+  <footer id="kontak" class="contact">
+    <div class="container">
+      <h2>Kontak</h2>
+      <p class="contact-lead">Hubungi saya lewat email atau WhatsApp.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a class="contact-icon" href="mailto:dimass120604@gmail.com" aria-label="Email" title="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+        <a class="contact-icon" href="https://wa.me/6285824800040" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+      </div>
+      <p class="contact-address"><i class="bi bi-geo-alt" aria-hidden="true"></i>Malalin, Kec. Cendana, Kab. Enrekang, Sulawesi Selatan</p>
+      <p class="copy">&copy; 2026 Dimas, S.Kom.</p>
+    </div>
+  </footer>
+
+  <!-- JENDELA VIDEO PROYEK (Modal Bootstrap, dipakai bersama; pemutar di kiri, daftar video di kanan) -->
+  <div class="modal fade" id="modal-video" tabindex="-1" aria-labelledby="judul-video" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header border-0 pb-0 px-4 pt-4">
+          <h3 class="modal-title h4" id="judul-video">Video proyek</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body px-4 pb-4">
+          <div id="video-main">
+            <div id="video-carousel" class="carousel slide video-carousel" aria-roledescription="carousel" aria-label="Pilihan video proyek">
+              <div class="carousel-inner" id="video-slides"></div>
+              <div class="carousel-indicators" id="video-dots"></div>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <button type="button" id="video-prev" class="video-arrow" data-bs-target="#video-carousel" data-bs-slide="prev" aria-label="Video sebelumnya"><i class="bi bi-chevron-left"></i></button>
+              <div class="flex-grow-1 text-center">
+                <p id="video-now" class="fw-semibold mb-0"></p>
+                <small id="video-count" class="text-body-secondary"></small>
+              </div>
+              <button type="button" id="video-next" class="video-arrow" data-bs-target="#video-carousel" data-bs-slide="next" aria-label="Video berikutnya"><i class="bi bi-chevron-right"></i></button>
+            </div>
+          </div>
+          <div id="video-empty" class="alert alert-secondary rounded-4 d-none mb-0" role="status">
+            <i class="bi bi-camera-video-off me-2"></i>Video untuk proyek ini belum ditambahkan.
+          </div>
+          <p id="video-desc" class="text-body-secondary mt-3 mb-0"></p>
+          <a id="video-yt" class="btn btn-outline-primary rounded-pill px-4 mt-3" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-youtube me-2"></i>Buka video ini di YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFIKASI (komponen Toast Bootstrap) -->
+  <div class="toast-container position-fixed start-50 translate-middle-x p-3">
+    <div id="cvToastOk" class="toast toast-success align-items-center border-0 rounded-4 shadow" role="status"
+         aria-live="polite" aria-atomic="true" data-bs-delay="4500">
+      <div class="d-flex">
+        <div class="toast-body">
+          <i class="bi bi-check-circle-fill me-2"></i>File berhasil diunduh. Cek folder Downloads.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-3 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button>
+      </div>
+    </div>
+    <div id="cvToastFail" class="toast text-bg-danger align-items-center border-0 rounded-4 shadow" role="alert"
+         aria-live="assertive" aria-atomic="true" data-bs-delay="6000">
+      <div class="d-flex">
+        <div class="toast-body">
+          <i class="bi bi-exclamation-triangle-fill me-2"></i>File belum tersedia. Coba lagi nanti.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-3 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
