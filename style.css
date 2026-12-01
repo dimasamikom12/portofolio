@@ -332,6 +332,11 @@ h1, h2, h3 { letter-spacing: -0.03em; line-height: 1.1; }
   color: var(--ink-soft);
 }
 .contact-address i { color: var(--accent); }
+/* Di layar sempit, teks alamat bisa dua baris: ikon pin dipindah ke atas, di tengah */
+@media (max-width: 575.98px) {
+  .contact-address { flex-direction: column; gap: 0.25rem; text-align: center; }
+  .contact-address i { font-size: 1.25rem; }
+}
 .copy {
   margin: 3.5rem 0 0 !important;
   padding-top: 1.5rem;
